@@ -1,0 +1,169 @@
+[
+    {
+        "brand": "Adidas",
+        "name": "Runfalcon 3.0 Shoes",
+        "score": "6/14",
+        "missing rubrics": [
+            "weight",
+            "available_sizes",
+            "durability",
+            "flat_cut",
+            "design",
+            "toe_style",
+            "fit_width",
+            "recommended_conditions"
+        ]
+    },
+    {
+        "brand": "Adidas",
+        "name": "Fluidflow 2.0 Shoes",
+        "score": "0/14",
+        "missing rubrics": [
+            "weight",
+            "available_sizes",
+            "materials",
+            "durability",
+            "recommended_activity",
+            "upper",
+            "midsole",
+            "outsole",
+            "flat_cut",
+            "design",
+            "toe_style",
+            "fastening",
+            "fit_width",
+            "recommended_conditions"
+        ]
+    },
+    {
+        "brand": "Adidas",
+        "name": "Duramo 10 Shoes",
+        "score": "3/14",
+        "missing rubrics": [
+            "weight",
+            "available_sizes",
+            "durability",
+            "midsole",
+            "outsole",
+            "flat_cut",
+            "design",
+            "toe_style",
+            "fastening",
+            "fit_width",
+            "recommended_conditions"
+        ]
+    },
+    {
+        "brand": "Adidas",
+        "name": "Lite Racer Adapt 4.0 Shoes",
+        "score": "5/14",
+        "missing rubrics": [
+            "weight",
+            "available_sizes",
+            "durability",
+            "outsole",
+            "flat_cut",
+            "design",
+            "toe_style",
+            "fit_width",
+            "recommended_conditions"
+        ]
+    },
+    {
+        "brand": "Adidas",
+        "name": "Pureboost 22 Shoes",
+        "score": "3/14",
+        "missing rubrics": [
+            "weight",
+            "available_sizes",
+            "materials",
+            "durability",
+            "upper",
+            "flat_cut",
+            "design",
+            "toe_style",
+            "fastening",
+            "fit_width",
+            "recommended_conditions"
+        ]
+    },
+    {
+        "brand": "Adidas",
+        "name": "Nebzed Cloudfoam Lifestyle Running Shoes",
+        "score": "5/14",
+        "missing rubrics": [
+            "weight",
+            "available_sizes",
+            "durability",
+            "outsole",
+            "flat_cut",
+            "toe_style",
+            "fastening",
+            "fit_width",
+            "recommended_conditions"
+        ]
+    },
+    {
+        "brand": "Adidas",
+        "name": "Ultraboost Light Shoes",
+        "score": "1/14",
+        "missing rubrics": [
+            "weight",
+            "available_sizes",
+            "materials",
+            "durability",
+            "recommended_activity",
+            "upper",
+            "outsole",
+            "flat_cut",
+            "design",
+            "toe_style",
+            "fastening",
+            "fit_width",
+            "recommended_conditions"
+        ]
+    },
+    {
+        "brand": "Adidas",
+        "name": "Avryn Shoes",
+        "score": "6/14",
+        "missing rubrics": [
+            "weight",
+            "available_sizes",
+            "durability",
+            "flat_cut",
+            "toe_style",
+            "fastening",
+            "fit_width",
+            "recommended_conditions"
+        ]
+    },
+    {
+        "brand": "Skechers",
+        "name": "Skechers Mens Flex Advantage Trainers - Black",
+        "score": "8/14",
+        "missing rubrics": [
+            "weight",
+            "available_sizes",
+            "durability",
+            "recommended_activity",
+            "fit_width",
+            "recommended_conditions"
+        ]
+    },
+    {
+        "brand": "Adidas",
+        "name": "Avryn Shoes",
+        "score": "6/14",
+        "missing rubrics": [
+            "weight",
+            "available_sizes",
+            "durability",
+            "flat_cut",
+            "toe_style",
+            "fastening",
+            "fit_width",
+            "recommended_conditions"
+        ]
+    }
+]

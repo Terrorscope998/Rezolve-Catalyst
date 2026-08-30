@@ -1,0 +1,212 @@
+[
+    {
+        "brand": "Adidas",
+        "name": "Runfalcon 3.0 Shoes",
+        "price": " 150",
+        "rubric": {
+            "weight": null,
+            "available_sizes": null,
+            "materials": "textile, recycled materials",
+            "durability": null,
+            "recommended_activity": "running, walking",
+            "upper": "textile",
+            "midsole": "Cloudfoam",
+            "outsole": "rubber",
+            "flat_cut": null,
+            "design": null,
+            "toe_style": null,
+            "fastening": "lace up",
+            "fit_width": null,
+            "recommended_conditions": null
+        }
+    },
+    {
+        "brand": "Adidas",
+        "name": "Fluidflow 2.0 Shoes",
+        "price": " 204",
+        "rubric": {
+            "weight": null,
+            "available_sizes": null,
+            "materials": null,
+            "durability": null,
+            "recommended_activity": null,
+            "upper": null,
+            "midsole": null,
+            "outsole": null,
+            "flat_cut": null,
+            "design": null,
+            "toe_style": null,
+            "fastening": null,
+            "fit_width": null,
+            "recommended_conditions": null
+        }
+    },
+    {
+        "brand": "Adidas",
+        "name": "Duramo 10 Shoes",
+        "price": " 149",
+        "rubric": {
+            "weight": null,
+            "available_sizes": null,
+            "materials": "recycled materials",
+            "durability": null,
+            "recommended_activity": "gym session, errands, casual wear",
+            "upper": "mesh",
+            "midsole": null,
+            "outsole": null,
+            "flat_cut": null,
+            "design": null,
+            "toe_style": null,
+            "fastening": null,
+            "fit_width": null,
+            "recommended_conditions": null
+        }
+    },
+    {
+        "brand": "Adidas",
+        "name": "Lite Racer Adapt 4.0 Shoes",
+        "price": " 167",
+        "rubric": {
+            "weight": null,
+            "available_sizes": null,
+            "materials": "Primegreen, high-performance recycled materials, 50% of upper is recycled content, no virgin polyester",
+            "durability": null,
+            "recommended_activity": "running",
+            "upper": "recycled content",
+            "midsole": "Cloudfoam cushioning",
+            "outsole": null,
+            "flat_cut": null,
+            "design": null,
+            "toe_style": null,
+            "fastening": "elastic strap",
+            "fit_width": null,
+            "recommended_conditions": null
+        }
+    },
+    {
+        "brand": "Adidas",
+        "name": "Pureboost 22 Shoes",
+        "price": " 322",
+        "rubric": {
+            "weight": null,
+            "available_sizes": null,
+            "materials": null,
+            "durability": null,
+            "recommended_activity": "running",
+            "upper": null,
+            "midsole": "adidas BOOST",
+            "outsole": "Stretchweb rubber",
+            "flat_cut": null,
+            "design": null,
+            "toe_style": null,
+            "fastening": null,
+            "fit_width": null,
+            "recommended_conditions": null
+        }
+    },
+    {
+        "brand": "Adidas",
+        "name": "Nebzed Cloudfoam Lifestyle Running Shoes",
+        "price": " 176",
+        "rubric": {
+            "weight": null,
+            "available_sizes": null,
+            "materials": "recycled materials",
+            "durability": null,
+            "recommended_activity": "running",
+            "upper": "at least 50% recycled content",
+            "midsole": "Cloudfoam cushioning",
+            "outsole": null,
+            "flat_cut": null,
+            "design": "running-style",
+            "toe_style": null,
+            "fastening": null,
+            "fit_width": null,
+            "recommended_conditions": null
+        }
+    },
+    {
+        "brand": "Adidas",
+        "name": "Ultraboost Light Shoes",
+        "price": " 448",
+        "rubric": {
+            "weight": null,
+            "available_sizes": null,
+            "materials": null,
+            "durability": null,
+            "recommended_activity": null,
+            "upper": null,
+            "midsole": "Light BOOST",
+            "outsole": null,
+            "flat_cut": null,
+            "design": null,
+            "toe_style": null,
+            "fastening": null,
+            "fit_width": null,
+            "recommended_conditions": null
+        }
+    },
+    {
+        "brand": "Adidas",
+        "name": "Avryn Shoes",
+        "price": " 323",
+        "rubric": {
+            "weight": null,
+            "available_sizes": null,
+            "materials": "recycled materials",
+            "durability": null,
+            "recommended_activity": "morning walk, evening with friends",
+            "upper": "airy mesh",
+            "midsole": "BOOST and Bounce cushioning",
+            "outsole": "chunky outsole",
+            "flat_cut": null,
+            "design": "classic touch",
+            "toe_style": null,
+            "fastening": null,
+            "fit_width": null,
+            "recommended_conditions": null
+        }
+    },
+    {
+        "brand": "Skechers",
+        "name": "Skechers Mens Flex Advantage Trainers - Black",
+        "price": " 108",
+        "rubric": {
+            "weight": null,
+            "available_sizes": null,
+            "materials": "Synthetic",
+            "durability": null,
+            "recommended_activity": null,
+            "upper": "Synthetic",
+            "midsole": "Shock Absorbing",
+            "outsole": "Non Slip",
+            "flat_cut": "Low Cut",
+            "design": "Plain",
+            "toe_style": "Round",
+            "fastening": "Lace Up",
+            "fit_width": null,
+            "recommended_conditions": null
+        }
+    },
+    {
+        "brand": "Adidas",
+        "name": "Avryn Shoes",
+        "price": " 330",
+        "rubric": {
+            "weight": null,
+            "available_sizes": null,
+            "materials": "recycled materials",
+            "durability": null,
+            "recommended_activity": "morning walk, evening with friends",
+            "upper": "airy mesh",
+            "midsole": "BOOST and Bounce cushioning",
+            "outsole": "chunky outsole",
+            "flat_cut": null,
+            "design": "classic touch",
+            "toe_style": null,
+            "fastening": null,
+            "fit_width": null,
+            "recommended_conditions": null
+        }
+    }
+]
